@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "cd frontend && npm ci && npm run build",
+  "functions": {
+    "main.py": {
+      "excludeFiles": "{backend/tests/**,backend/.pytest_cache/**,frontend/src/**,frontend/public/**,frontend/node_modules/**,frontend/package*.json,frontend/vite.config.js,frontend/tailwind.config.js,frontend/postcss.config.js}"
+    }
+  }
+}
